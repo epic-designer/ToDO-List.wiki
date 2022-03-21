@@ -1,4 +1,5 @@
 # ToDO-List
+![image](https://github.com/epic-designer/ToDO-List/blob/master/imgs/logo.png)
 
 
 This is ToDo list website where you can code down your daily tasks...
